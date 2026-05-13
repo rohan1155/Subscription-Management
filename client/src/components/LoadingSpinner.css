@@ -1,0 +1,37 @@
+.spinner-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3xl);
+}
+
+.spinner-sm { padding: var(--space-md); }
+.spinner-sm .spinner { width: 24px; height: 24px; }
+.spinner-md .spinner { width: 40px; height: 40px; }
+.spinner-lg .spinner { width: 60px; height: 60px; }
+
+.spinner {
+  position: relative;
+}
+
+.spinner-ring {
+  position: absolute;
+  inset: 0;
+  border: 3px solid transparent;
+  border-top-color: var(--accent-primary);
+  border-radius: 50%;
+  animation: spin 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+}
+
+.spinner-ring:nth-child(1) {
+  animation-delay: -0.45s;
+  border-top-color: var(--accent-secondary);
+}
+.spinner-ring:nth-child(2) {
+  animation-delay: -0.3s;
+  inset: 3px;
+}
+.spinner-ring:nth-child(3) {
+  animation-delay: -0.15s;
+  inset: 6px;
+}

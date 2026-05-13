@@ -1,0 +1,108 @@
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.plan-card-popular {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 30px var(--accent-primary-glow);
+}
+.plan-card-popular::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent-gradient);
+}
+
+.plan-card-badge {
+  position: absolute;
+  top: var(--space-md);
+  right: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: var(--accent-gradient);
+  color: white;
+  font-size: var(--font-xs);
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+}
+
+.plan-card-header {
+  margin-bottom: var(--space-md);
+}
+
+.plan-card-name {
+  font-size: var(--font-xl);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.plan-card-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.125rem;
+}
+
+.plan-card-currency {
+  font-size: var(--font-lg);
+  font-weight: 600;
+  color: var(--accent-primary);
+}
+
+.plan-card-amount {
+  font-size: var(--font-4xl);
+  font-weight: 800;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.plan-card-period {
+  font-size: var(--font-sm);
+  color: var(--text-muted);
+  margin-left: 0.25rem;
+}
+
+.plan-card-description {
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+  line-height: 1.6;
+  margin-bottom: var(--space-lg);
+}
+
+.plan-card-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+  flex: 1;
+}
+
+.plan-card-feature {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+}
+
+.plan-card-feature-icon {
+  color: var(--success);
+  flex-shrink: 0;
+  font-size: 1.1rem;
+}
+
+.plan-card-footer {
+  margin-top: auto;
+}

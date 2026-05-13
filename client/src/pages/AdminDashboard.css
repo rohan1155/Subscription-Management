@@ -1,0 +1,54 @@
+.admin-charts {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.chart-title {
+  font-size: var(--font-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+}
+
+.chart-container {
+  width: 100%;
+}
+
+.admin-subs-section {
+  margin-top: var(--space-xl);
+}
+
+.admin-subs-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.admin-subs-header h3 {
+  font-size: var(--font-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.admin-subs-controls {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+  .admin-charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Recharts label color fix */
+.recharts-pie-label-text {
+  fill: var(--text-secondary) !important;
+  font-size: 12px;
+}
